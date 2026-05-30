@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.template.Aska
+Exec=/usr/bin/ru.template.Aska
+Name=Aska
+Name[ru]=Аска
+
+[X-Application]
+Permissions=SecureStorage;PushNotifications;DeviceInfo;Audio;Internet;MediaIndexing;Microphone;UserDirs
+OrganizationName=ru.template
+ApplicationName=Aska
+ExecDBus=/usr/bin/ru.template.Aska
